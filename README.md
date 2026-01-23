@@ -1,2 +1,2 @@
-# Matplotib_trick
+# Matplotlib_trick
 belajar matplotib
