@@ -1,2 +1,2 @@
 # Matplotlib_trick
-belajar matplotib
+belajar matplotlib
